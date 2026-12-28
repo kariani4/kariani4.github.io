@@ -1,4 +1,4 @@
-# Kian
+# Kian Ariani
 
 Statistics and public health graduate focused on finance operations and process improvement.
 

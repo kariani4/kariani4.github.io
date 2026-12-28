@@ -14,7 +14,7 @@ invoicing and training-hour tracking.
 ## Projects
 
 ### [Training Grant Reimbursement Tracker](https://github.com/kariani4/grant-reimbursement-tracker)
-A SQL project that finds eligible grant money that hasn't been invoiced.
+A SQL and Power BI project that finds eligible grant money that hasn't been invoiced.
 
 **Finding:** 22 employees had not been invoiced, leaving $60,528 unclaimed
 (simulated data).

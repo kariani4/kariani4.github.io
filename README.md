@@ -9,7 +9,7 @@ invoicing and training-hour tracking.
 
 ## Skills
 - Excel (including pivot tables)
-- SQL and Power BI (foundational, actively building)
+- SQL and Power BI
 
 ## Projects
 

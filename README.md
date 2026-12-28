@@ -1,6 +1,6 @@
 # Kian
 
-Analyst focused on finance operations and process improvement.
+Statistics and public health graduate focused on finance operations and process improvement.
 
 ## About me
 I have a B.S. in Statistics and a Master of Public Health. In my current role
@@ -12,6 +12,9 @@ invoicing and training-hour tracking.
 - SQL and Power BI (foundational, actively building)
 
 ## Projects
-**Training Grant Reimbursement Tracker** (in progress)
-A SQL and Power BI project using made-up data to track earned, billed and
-remaining grant funds.
+
+### [Training Grant Reimbursement Tracker](https://github.com/kariani4/grant-reimbursement-tracker)
+A SQL project that finds eligible grant money that hasn't been invoiced.
+
+**Finding:** 22 employees had not been invoiced, leaving $60,528 unclaimed
+(simulated data).
